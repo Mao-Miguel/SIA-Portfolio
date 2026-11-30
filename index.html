@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mao Miguel V. Arcebuche | Data Science &amp; IT Student</title>
+  <meta name="description" content="Portfolio of Mao Miguel V. Arcebuche, Data Science and IT student building data analysis workflows, SQL database systems, and web applications. Open to internships / OJT.">
+  <meta name="author" content="Mao Miguel V. Arcebuche">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#F2F5EE">
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mao Miguel V. Arcebuche | Data Science &amp; IT Student">
+  <meta property="og:description" content="Data analysis, SQL database design, and web engineering. Three case studies, open to internships / OJT.">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:image:alt" content="Mao Miguel V. Arcebuche portfolio preview">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+
+  <!--
+    DESIGN RATIONALE (for academic documentation)
+    1. Hero names the role immediately. A reviewer scanning for role fit should
+       learn who this is, what they do, and their availability without scrolling.
+    2. Project cards foreground evidence (problem, constraints, decision, result)
+       instead of screenshots alone, so judgment is visible, not just output.
+    3. Restrained styling (flat blocks, crisp borders, one palette, no animation
+       that is not triggered by the user) keeps attention on content and keeps
+       the page fast and accessible.
+  -->
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="#top" aria-label="Mao Miguel V. Arcebuche, back to top">MA</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        Menu
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#work">Selected Work</a></li>
+          <li><a href="#capabilities">Capabilities</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__text">
+        <h1 id="hero-title">Mao Miguel V. Arcebuche</h1>
+        <p class="hero__role">Data Science &amp; IT Student / Junior Data &amp; Software Developer</p>
+        <p class="hero__summary">
+          I build data analysis workflows, SQL database systems, and the web
+          applications that make that data usable.
+        </p>
+        <p class="status"><span class="status__dot" aria-hidden="true"></span>Open to internships / OJT</p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="#work">View selected work</a>
+          <a class="button button--secondary" href="#contact">Contact me</a>
+        </div>
+        </div>
+        <figure class="hero__photo">
+          <img src="assets/mao-miguel.jpg" width="400" height="400"
+               alt="Portrait of Mao Miguel V. Arcebuche, smiling, wearing glasses and a cream barong">
+        </figure>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK -->
+    <section id="work" class="section" aria-labelledby="work-title">
+      <div class="container">
+        <h2 id="work-title">Selected Work</h2>
+        <p class="section__intro">
+          Three connected case studies: one dataset analysis, one database
+          design, and one web app that serves that database.
+          Entries marked <span class="tag tag--placeholder">PLACEHOLDER</span>
+          are draft content to be replaced with final results.
+        </p>
+
+        <div class="controls">
+          <div class="control-group" role="group" aria-labelledby="filter-label">
+            <span id="filter-label" class="control-label">Filter by domain</span>
+            <div class="control-buttons">
+              <button type="button" class="chip" data-filter="All" aria-pressed="true">All</button>
+              <button type="button" class="chip" data-filter="Data Analysis" aria-pressed="false">Data Analysis</button>
+              <button type="button" class="chip" data-filter="Databases &amp; Systems" aria-pressed="false">Databases &amp; Systems</button>
+              <button type="button" class="chip" data-filter="Web Engineering" aria-pressed="false">Web Engineering</button>
+            </div>
+          </div>
+
+          <div class="control-group" role="group" aria-labelledby="view-label">
+            <span id="view-label" class="control-label">Case study view</span>
+            <div class="control-buttons">
+              <button type="button" class="chip" data-view="summary" aria-pressed="true">Summary</button>
+              <button type="button" class="chip" data-view="evidence" aria-pressed="false">Technical / Evidence</button>
+            </div>
+          </div>
+
+          <p id="filter-status" class="visually-hidden" role="status" aria-live="polite"></p>
+        </div>
+
+        <!-- Cards are rendered here by app.js from the PROJECTS array -->
+        <div id="project-grid" class="project-grid">
+          <noscript>
+            <p class="notice">
+              The case study cards need JavaScript. Please enable it, or view the
+              source repository at
+              <a href="https://github.com/Mao-Miguel">github.com/Mao-Miguel</a>.
+            </p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES -->
+    <section id="capabilities" class="section section--alt" aria-labelledby="cap-title">
+      <div class="container">
+        <h2 id="cap-title">Capabilities</h2>
+        <p class="section__intro">Grouped by what each set of tools lets me do.</p>
+
+        <div class="capability-grid">
+          <article class="capability">
+            <h3>Data analysis &amp; modeling</h3>
+            <p>Clean, explore, and summarize datasets, then show the findings in clear charts.</p>
+            <ul class="tag-list" aria-label="Tools for data analysis and modeling">
+              <li class="tag">Python</li>
+              <li class="tag">Pandas</li>
+              <li class="tag">NumPy</li>
+              <li class="tag">SciPy</li>
+              <li class="tag">Matplotlib</li>
+              <li class="tag">R</li>
+            </ul>
+          </article>
+
+          <article class="capability">
+            <h3>Database design &amp; querying</h3>
+            <p>Design normalized relational schemas and write SQL checks that catch bad data.</p>
+            <ul class="tag-list" aria-label="Tools for database design and querying">
+              <li class="tag">MySQL</li>
+              <li class="tag">Schema normalization</li>
+              <li class="tag">SQL QA</li>
+            </ul>
+          </article>
+
+          <article class="capability">
+            <h3>Web &amp; application development</h3>
+            <p>Build accessible, responsive interfaces and the server code behind them.</p>
+            <ul class="tag-list" aria-label="Tools for web and application development">
+              <li class="tag">HTML5</li>
+              <li class="tag">CSS3</li>
+              <li class="tag">JavaScript</li>
+              <li class="tag">PHP</li>
+              <li class="tag">Java</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section" aria-labelledby="exp-title">
+      <div class="container">
+        <h2 id="exp-title">Experience &amp; academic milestones</h2>
+        <p class="section__intro">
+          Entries marked
+          <span class="tag tag--placeholder">PLACEHOLDER</span>
+          are still to be filled in.
+        </p>
+
+        <ol class="timeline">
+          <li class="timeline__item">
+            <p class="timeline__date">[PLACEHOLDER: year]</p>
+            <h3>Data science exploratory studies</h3>
+            <p>[PLACEHOLDER: scope and one concrete outcome, e.g. datasets analyzed, methods used.]</p>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date">[PLACEHOLDER: year]</p>
+            <h3>Database and web systems coursework</h3>
+            <p>[PLACEHOLDER: scope and one concrete outcome, e.g. schemas designed, apps delivered.]</p>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date"><time datetime="2025-10">October 2025</time> · PUP Sta. Mesa, Manila</p>
+            <h3>PUP Technology Festival Hackathon 2025: Top 8 finalist</h3>
+            <p>
+              Built a prototype in an 8-hour deadline for the theme
+              &ldquo;PUP Digital Bayanihan&rdquo;: an app where PUP students can
+              offer and monetize their skills, services, and creative work.
+            </p>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date"><time datetime="2025-04">April 2025</time> · PUP Sta. Mesa, Manila</p>
+            <h3>Pantropi-code Ideathon (PUP The Programmers&rsquo; Guild): 1st place</h3>
+            <p>
+              Outperformed 12 other teams by pitching a data-driven answer to
+              renewable energy demand: solar-powered sheds and bus stops in
+              Manila that reuse existing infrastructure.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section section--alt" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title">About</h2>
+        <div class="prose">
+          <p>
+            [PLACEHOLDER: edit before submission.] I'm a Data Science and IT
+            student who likes problems where messy information has to become
+            something people can trust and use. I approach them the same way
+            each time: define the question, check the data, choose the simplest
+            tool that works, and verify the result.
+          </p>
+          <p>
+            My projects follow that path from analysis, to database design, to a
+            web interface that lets other people explore the data themselves.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title">Contact</h2>
+        <p class="section__intro">Open to internships / OJT. Email is the fastest way to reach me.</p>
+
+        <ul class="contact-list">
+          <li>
+            <span class="contact-list__label">Email</span>
+            <a href="mailto:maomiguelarcebuche.work@gmail.com">maomiguelarcebuche.work@gmail.com</a>
+          </li>
+          <li>
+            <span class="contact-list__label">GitHub</span>
+            <a href="https://github.com/Mao-Miguel" rel="noopener">github.com/Mao-Miguel</a>
+          </li>
+          <li>
+            <span class="contact-list__label">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/mao-miguel-arcebuche" rel="noopener">linkedin.com/in/mao-miguel-arcebuche</a>
+          </li>
+        </ul>
+
+        <div class="copy-email">
+          <button type="button" id="copy-email" class="button button--primary"
+                  data-email="maomiguelarcebuche.work@gmail.com">Copy email address</button>
+          <p id="copy-status" class="copy-email__status" role="status" aria-live="polite"></p>
+        </div>
+
+        <p class="print-hint">Tip: press Ctrl + P to print this page as a résumé.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Mao Miguel V. Arcebuche. Built with HTML5, CSS3, and vanilla JavaScript.</p>
+    </div>
+  </footer>
+</body>
+</html>
